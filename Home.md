@@ -5,6 +5,7 @@ Below screenshot is the code snippet for Hello World text with red color
 ![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Blue%20color%20text%20changed%20to%20Red.JPG)
 
 Final Output
+
 ![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Hello%20World%20Application%20screenshot.JPG)
 
 3.ZenHub
