@@ -1,6 +1,10 @@
 1. Hello World Android Application
+Added extra code to the given default android hello world app. Changed the color of the text from blue to red.
+Below screenshot is the code snippet for Hello World text with blue color
+![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Blue%20color%20text%20changed%20to%20Red.JPG)
 
-
+Final Output
+![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Hello%20World%20Application%20screenshot.JPG)
 
 3.ZenHub
 Creating 5 tasks for each of the 3 milestones.
