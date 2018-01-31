@@ -8,6 +8,9 @@ Final Output
 
 ![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Hello%20World%20Application%20screenshot.JPG)
 
+References:
+http://android4beginners.com/2013/07/lesson-1-3-how-to-change-a-color-of-text-and-background-in-textview/
+
 3.ZenHub
 Creating 5 tasks for each of the 3 milestones.
 ![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Boards%2C%20Iterations%20and%20Tasks.JPG)
