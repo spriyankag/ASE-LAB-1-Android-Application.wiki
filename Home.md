@@ -2,7 +2,7 @@
 
 Added extra code to the given default android hello world app. Changed the color of the text from blue to red.
 Below screenshot is the code snippet for Hello World text with red color
-![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Blue%20color%20text%20changed%20to%20Red.JPG)
+![](https://github.com/spriyankag/CS5551_12_labassignments/blob/master/documentation/Blue%20color%20text%20changed%20to%20Red.JPG)
 
 Final Output
 
