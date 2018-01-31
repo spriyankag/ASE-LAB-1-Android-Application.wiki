@@ -6,7 +6,7 @@ Below screenshot is the code snippet for Hello World text with red color
 
 Final Output
 
-https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/Lab1/documentation/Hello%20World%20Application%20screenshot.JPG
+![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/Lab1/documentation/Hello%20World%20Application%20screenshot.JPG)
 
 Source Code:
 
