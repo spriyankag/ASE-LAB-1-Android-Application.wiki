@@ -8,6 +8,9 @@ Final Output
 
 ![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/documentation/Hello%20World%20Application%20screenshot.JPG)
 
+Android code link:
+https://github.com/spriyankag/CS5551_1-2_labassignments/tree/master/Lab1/source/Android%20code
+
 References:
 
 http://android4beginners.com/2013/07/lesson-1-3-how-to-change-a-color-of-text-and-background-in-textview/
