@@ -1,4 +1,4 @@
-Written code in angularJS and Jquery. Reading data from edamam API and displaying calories count and total weight as output. Used html and CSS in front end
+Written code in angularJS and Jquery. Reading data from edamam API and Watson API and displaying calories count and total weight as output. Used html and CSS in front end
 
 AngularJS code
 
