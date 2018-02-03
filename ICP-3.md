@@ -1,4 +1,3 @@
-
 AngularJS code
 ![](https://github.com/spriyankag/CS5551_1-2_labassignments/blob/master/ICP-3/Documentation/AngularJS%20code.JPG)
 
